@@ -1,0 +1,14 @@
+No.of edge: 5
+No.of discoloured: 6
+No.of cluster: 3
+No.of dust: 8
+No.of whole: 80
+No.of foreign: 2
+No.of broken: 21
+
+Broken (%) = 20.7921
+
+Longest: 9
+Shortest: 0
+Average: 76
+[exit code 0] Press Enter to close

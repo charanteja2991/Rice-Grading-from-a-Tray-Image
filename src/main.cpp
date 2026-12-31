@@ -79,6 +79,7 @@ int main()
     if (!csv_importer.is_open())
     {
         std::cout << "File not present";
+        return 0;
     }
 
     short iteration = 0;
@@ -116,4 +117,6 @@ int main()
 
     std::cout << "\nLongest: " << longest_length << "\nShortest: " << shortest_length
               << "\nAverage: " << avg_length;
+
+    return 0;
 }
