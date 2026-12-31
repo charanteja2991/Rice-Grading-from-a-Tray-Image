@@ -1,3 +1,0 @@
-/home/charanteja/Projects/C++/Rice-Grading-from-a-Tray-Image/build/CMakeFiles/Rice-Grading-from-a-Tray-Image.dir
-/home/charanteja/Projects/C++/Rice-Grading-from-a-Tray-Image/build/CMakeFiles/edit_cache.dir
-/home/charanteja/Projects/C++/Rice-Grading-from-a-Tray-Image/build/CMakeFiles/rebuild_cache.dir
